@@ -579,7 +579,7 @@ html.side-boot .app,html.side-boot .side *{transition:none!important}
 [data-eb=light] .sc-w,[data-eb=light] .sc-w.lit{fill:#A7D3F0;opacity:.95;animation:none}
 [data-eb=light] .sc-road{fill:#8B9099}
 [data-eb=light] .sc-lane{stroke:#DCE6F0;opacity:.9}
-[data-eb=light] .sc-lr,[data-eb=light] .sc-lb{opacity:.6}
+[data-eb=light] .sc-lr,[data-eb=light] .sc-lb{opacity:1}
 [data-eb=light] .fleet .road{background:#8B9099}
 [data-eb=light] .sc-ladder{stroke:#9CA3AF}
 @media (prefers-reduced-motion:reduce){.sc-clouds,.sc-sunglow{animation:none}}
@@ -640,10 +640,10 @@ html.theme-swap *,html.theme-swap *::before,html.theme-swap *::after{transition:
 [data-eb=light] .sc-pol{fill:var(--e-blue)}
 [data-eb=light] .sc-stripe2{fill:var(--e-yellow)}
 [data-eb=light] .sc-head{fill:var(--e-yellow-bg)}
-[data-eb=light] .sc-glass{fill:var(--e-blue-bg)}
-[data-eb=light] .sc-lr{fill:var(--e-red)}[data-eb=light] .sc-lb{fill:var(--e-blue)}
+[data-eb=light] .sc-glass{fill:#6A97C6}
+[data-eb=light] .sc-lr{fill:#FF1F3D}[data-eb=light] .sc-lb{fill:#1F6FFF}
 [data-eb=light] .sc-sun{fill:var(--e-yellow)}[data-eb=light] .sc-sunglow{fill:var(--e-yellow-bg)}
-[data-eb=light] .sc-w,[data-eb=light] .sc-w.lit{fill:var(--e-blue-bg)}
+[data-eb=light] .sc-w,[data-eb=light] .sc-w.lit{fill:#6A97C6}
 [data-eb=light] .sc-t2{fill:var(--e-red-bg)}
 [data-eb=light] .scene{background:var(--e-blue-bg)}[data-eb=light] #scSky stop:first-child{stop-color:color-mix(in srgb,var(--e-blue) 45%,var(--e-blue-bg))}[data-eb=light] #scSky stop:last-child{stop-color:var(--e-blue-bg)}
 
@@ -666,7 +666,7 @@ html.theme-swap *,html.theme-swap *::before,html.theme-swap *::after{transition:
 @media (prefers-reduced-motion:reduce){.sc-moon{animation:none}}
 /* light theme (blue): scene paints and readable Gantt labels */
 [data-eb=light] .sc-t2{fill:#E3B9A3}
-[data-eb=light] .sc-w,[data-eb=light] .sc-w.lit{fill:#BFD3E8}
+[data-eb=light] .sc-w,[data-eb=light] .sc-w.lit{fill:#6A97C6}
 [data-eb=light] .adot.g2,[data-eb=light] .gb.g2,[data-eb=light] .gb.g2 span,[data-eb=light] .adot.g3,[data-eb=light] .gb.g3,[data-eb=light] .gb.g3 span{color:#0B0F14}
 
 /* tables: every cell centred horizontally and vertically */

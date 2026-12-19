@@ -433,7 +433,7 @@ function layoutStrip(){
 
 /* isometric 3D vehicle cards that tilt toward the pointer */
 /* light theme: the 3D vehicles swap their bright paints for the earthy palette (dark keeps the original paints) */
-const IV_LIGHT={'#D45A6C':'#B64F56','#D0566A':'#B64F56','#B84557':'#9B3D44','#F1D27C':'#D4B25E','#F7E3A1':'#F6EED4','#9EC3E8':'#DFE9F5','#4356A0':'#517497','#E6E9F3':'#E2ECF5','#5F8FE0':'#517497','#E2566C':'#B64F56','#9CC0FF':'#DFE9F5','#FF9AA8':'#F8E3E5'};
+const IV_LIGHT={'#D45A6C':'#B64F56','#D0566A':'#B64F56','#B84557':'#9B3D44','#F1D27C':'#D4B25E','#F7E3A1':'#F6EED4','#9EC3E8':'#6A97C6','#4356A0':'#517497','#E6E9F3':'#E2ECF5','#5F8FE0':'#517497','#E2566C':'#B64F56','#9CC0FF':'#1F6FFF','#FF9AA8':'#FF1F3D'};
 const IV_SH={'':1,'106':1.06,'93':0.93,'78':0.78};
 (function(){try{const hex=h=>[parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)];let css='';
   Object.keys(IV_LIGHT).forEach(k=>Object.keys(IV_SH).forEach(sk=>{const b=IV_SH[sk];css+='[data-eb=light] .iv'+k.slice(1)+sk+'{fill:rgb('+hex(IV_LIGHT[k]).map(v=>Math.min(255,Math.round(v*b))).join(',')+')}';}));
